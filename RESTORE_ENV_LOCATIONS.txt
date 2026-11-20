@@ -1,0 +1,10 @@
+﻿Repository: Activity-1
+Source folder: E:\My projects\Activity 1
+Date: 2026-11-20 21:26:49
+
+Environment and credential files (restore to this exact repository-relative path):
+
+- .env
+- labsuser.pem
+
+Each path is relative to this repository root.
